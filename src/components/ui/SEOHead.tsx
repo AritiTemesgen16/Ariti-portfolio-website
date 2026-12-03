@@ -7,7 +7,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   title = "Ariti Temesgen Wayu | Software Developer & Full-Stack Engineer Ethiopia",
   description = "Official portfolio of Ariti Temesgen Wayu, Software Developer based in Ethiopia. Specializing in full-stack React, Node.js, PostgreSQL, MongoDB applications, case studies & custom business systems.",
   canonical = "https://arititemesgen.com",
-  keywords = ["Ariti Temesgen Wayu", "Software Developer Ethiopia", "Full Stack Developer Ethiopia", "React Developer Ethiopia", "Node.js Developer Ethiopia", "Freelance Web Developer Ethiopia", "Ethiopia Software Engineer", "SmartSpend", "AgriConnect Ethiopia", "PharmaCore Ethiopia"],
+  keywords = ["Ariti Temesgen Wayu", "Software Developer Ethiopia", "Full Stack Developer Ethiopia", "React Developer Ethiopia", "Node.js Developer Ethiopia", "Freelance Web Developer Ethiopia", "Ethiopia Software Engineer", "SmartSpend", "EthiConnect", "PharmaCore Ethiopia"],
   ogImage = "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
   jsonLd
 }) => {
