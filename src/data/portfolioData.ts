@@ -37,6 +37,103 @@ export const PROFILE = {
 
 export const PROJECTS: Project[] = [
   {
+    id: "ethiconnect",
+    slug: "ethiconnect",
+    title: "EthiConnect",
+    subtitle: "Ethiopia's Agricultural Marketplace",
+    category: "AgriTech",
+    summary: "EthiConnect is building a more connected agricultural marketplace in Ethiopia, bringing farmers, producers, suppliers, buyers, and verified transport providers into one digital platform. It helps participants discover available products, connect with potential trading partners, and find transport support for moving agricultural goods.",
+    featured: true,
+    coverImage: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80",
+    period: "2025 - Present",
+    role: "Founder & Full-Stack Developer",
+    technologies: ["React", "TypeScript", "Supabase", "Tailwind CSS", "Lovable"],
+    caseStudy: {
+      valueProposition: "A digital marketplace creating clearer connections between Ethiopia's agricultural producers, buyers, suppliers, and transport providers.",
+      overview: "EthiConnect is an Ethiopian agricultural marketplace designed to make it easier for farmers and producers to reach potential buyers, for buyers to discover available agricultural products, and for suppliers and verified transport providers to participate in the same marketplace. The goal is to help agricultural businesses find one another and create more opportunities for trade.",
+      problem: "Agricultural producers and buyers can struggle to find one another, compare available supply, and coordinate the services needed to move goods. Fragmented connections can make it harder for producers to reach new markets and for buyers to discover reliable sources.",
+      targetUsers: [
+        "Farmers and agricultural producers looking to reach more potential buyers",
+        "Buyers and businesses searching for available agricultural products",
+        "Suppliers serving agricultural businesses and producers",
+        "Verified transport providers supporting the movement of agricultural goods"
+      ],
+      myRole: "Founder & Full-Stack Developer — I lead the product direction and build the platform, shaping its user experience, application features, and Supabase-backed data services.",
+      solution: "Built a digital marketplace that brings the key participants in agricultural trade together. EthiConnect gives producers and suppliers a place to present available products, helps buyers discover potential sources, and includes verified transport providers as part of the wider marketplace.",
+      coreFeatures: [
+        "Agricultural Marketplace: A shared digital space for farmers, producers, suppliers, and buyers",
+        "Product Discovery: Helps buyers explore agricultural products and connect with potential suppliers",
+        "Producer Connections: Gives farmers and producers another channel to present their available products",
+        "Verified Transport Network: Connects marketplace participants with verified transport providers",
+        "Multilingual Direction: Designed around the needs of users across Ethiopia, with English, Amharic, and Afaan Oromoo language support"
+      ],
+      technicalArchitecture: [
+        "React and TypeScript application delivering the marketplace user experience",
+        "Supabase-backed application data and backend services",
+        "Responsive web experience designed for access across desktop and mobile devices",
+        "Product development and deployment workflow managed through Lovable"
+      ],
+      technologyStack: [
+        { category: "Frontend", items: ["React", "TypeScript", "Tailwind CSS"] },
+        { category: "Backend & Data", items: ["Supabase"] },
+        { category: "Development Workflow", items: ["Lovable", "Git & GitHub"] }
+      ],
+      databaseDesign: {
+        overview: "EthiConnect uses Supabase-backed data services to support its marketplace experience. Detailed database schema and internal implementation information are not published in this public case study.",
+        primaryEntities: [],
+        indexingStrategy: "Detailed database indexing and query implementation are intentionally omitted from this public overview."
+      },
+      importantTechnicalDecisions: [
+        {
+          title: "One Marketplace for Multiple Participants",
+          decision: "Designed the product around farmers, producers, suppliers, buyers, and verified transport providers rather than treating each group as a separate service.",
+          rationale: "A shared marketplace experience helps participants discover relevant connections within the agricultural supply chain."
+        },
+        {
+          title: "Accessible Across Devices",
+          decision: "Built a responsive web experience for desktop and mobile use.",
+          rationale: "Agricultural marketplace participants need to access product and supplier information from the devices available to them."
+        },
+        {
+          title: "Supabase-Backed Application Data",
+          decision: "Used Supabase as the platform's backend and data service.",
+          rationale: "Keeps application data and backend capabilities connected to the React and TypeScript experience."
+        }
+      ],
+      challenges: [
+        {
+          challenge: "Serving different participant groups with different needs in one marketplace.",
+          solution: "Organized the product around the core marketplace roles: producers, suppliers, buyers, and verified transport providers."
+        },
+        {
+          challenge: "Making the platform approachable across different devices and language preferences.",
+          solution: "Focused on responsive layouts and multilingual support for the Ethiopian user base."
+        }
+      ],
+      securityConsiderations: [
+        "Application data and backend access are handled through Supabase services",
+        "Transport providers are presented as verified participants in the marketplace"
+      ],
+      performanceConsiderations: [
+        "Responsive layouts support use across desktop and mobile screens",
+        "The web platform avoids requiring users to install a desktop application to access the marketplace"
+      ],
+      futureImprovements: [
+        "Expand producer, supplier, buyer, and transport-provider participation across more Ethiopian markets",
+        "Improve product discovery and connections between marketplace participants",
+        "Continue refining the experience based on feedback from real farmers, buyers, and suppliers"
+      ],
+      lessonsLearned: [
+        "A useful marketplace must serve the needs of every participant in the supply chain, not only one side of the transaction.",
+        "Building for a diverse local market requires clear interfaces, language accessibility, and attention to mobile use."
+      ],
+      screenshots: [],
+      githubUrl: "",
+      demoUrl: "https://ethiconnect.et",
+      measuredResultsNote: "EthiConnect is focused on building marketplace participation and connections. Verified user, transaction, and revenue metrics are not published."
+    }
+  },
+  {
     id: "melala-pharmaceutical",
     slug: "melala-pharmaceutical",
     title: "Melala Pharmaceutical Wholesale",
@@ -325,103 +422,6 @@ export const PROJECTS: Project[] = [
       githubUrl: "https://github.com/arititemesgen/smartspend-finance",
       demoUrl: "https://smartspend.demo.app",
       measuredResultsNote: "User adoption statistics and production server metrics are currently Not yet measured."
-    }
-  },
-  {
-    id: "ethiconnect",
-    slug: "ethiconnect",
-    title: "EthiConnect",
-    subtitle: "Ethiopia's Agricultural Marketplace",
-    category: "AgriTech",
-    summary: "EthiConnect is building a more connected agricultural marketplace in Ethiopia, bringing farmers, producers, suppliers, buyers, and verified transport providers into one digital platform. It helps participants discover available products, connect with potential trading partners, and find transport support for moving agricultural goods.",
-    featured: true,
-    coverImage: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80",
-    period: "2025 - Present",
-    role: "Founder & Full-Stack Developer",
-    technologies: ["React", "TypeScript", "Supabase", "Tailwind CSS", "Lovable"],
-    caseStudy: {
-      valueProposition: "A digital marketplace creating clearer connections between Ethiopia's agricultural producers, buyers, suppliers, and transport providers.",
-      overview: "EthiConnect is an Ethiopian agricultural marketplace designed to make it easier for farmers and producers to reach potential buyers, for buyers to discover available agricultural products, and for suppliers and verified transport providers to participate in the same marketplace. The goal is to help agricultural businesses find one another and create more opportunities for trade.",
-      problem: "Agricultural producers and buyers can struggle to find one another, compare available supply, and coordinate the services needed to move goods. Fragmented connections can make it harder for producers to reach new markets and for buyers to discover reliable sources.",
-      targetUsers: [
-        "Farmers and agricultural producers looking to reach more potential buyers",
-        "Buyers and businesses searching for available agricultural products",
-        "Suppliers serving agricultural businesses and producers",
-        "Verified transport providers supporting the movement of agricultural goods"
-      ],
-      myRole: "Founder & Full-Stack Developer — I lead the product direction and build the platform, shaping its user experience, application features, and Supabase-backed data services.",
-      solution: "Built a digital marketplace that brings the key participants in agricultural trade together. EthiConnect gives producers and suppliers a place to present available products, helps buyers discover potential sources, and includes verified transport providers as part of the wider marketplace.",
-      coreFeatures: [
-        "Agricultural Marketplace: A shared digital space for farmers, producers, suppliers, and buyers",
-        "Product Discovery: Helps buyers explore agricultural products and connect with potential suppliers",
-        "Producer Connections: Gives farmers and producers another channel to present their available products",
-        "Verified Transport Network: Connects marketplace participants with verified transport providers",
-        "Multilingual Direction: Designed around the needs of users across Ethiopia, with English, Amharic, and Afaan Oromoo language support"
-      ],
-      technicalArchitecture: [
-        "React and TypeScript application delivering the marketplace user experience",
-        "Supabase-backed application data and backend services",
-        "Responsive web experience designed for access across desktop and mobile devices",
-        "Product development and deployment workflow managed through Lovable"
-      ],
-      technologyStack: [
-        { category: "Frontend", items: ["React", "TypeScript", "Tailwind CSS"] },
-        { category: "Backend & Data", items: ["Supabase"] },
-        { category: "Development Workflow", items: ["Lovable", "Git & GitHub"] }
-      ],
-      databaseDesign: {
-        overview: "EthiConnect uses Supabase-backed data services to support its marketplace experience. Detailed database schema and internal implementation information are not published in this public case study.",
-        primaryEntities: [],
-        indexingStrategy: "Detailed database indexing and query implementation are intentionally omitted from this public overview."
-      },
-      importantTechnicalDecisions: [
-        {
-          title: "One Marketplace for Multiple Participants",
-          decision: "Designed the product around farmers, producers, suppliers, buyers, and verified transport providers rather than treating each group as a separate service.",
-          rationale: "A shared marketplace experience helps participants discover relevant connections within the agricultural supply chain."
-        },
-        {
-          title: "Accessible Across Devices",
-          decision: "Built a responsive web experience for desktop and mobile use.",
-          rationale: "Agricultural marketplace participants need to access product and supplier information from the devices available to them."
-        },
-        {
-          title: "Supabase-Backed Application Data",
-          decision: "Used Supabase as the platform's backend and data service.",
-          rationale: "Keeps application data and backend capabilities connected to the React and TypeScript experience."
-        }
-      ],
-      challenges: [
-        {
-          challenge: "Serving different participant groups with different needs in one marketplace.",
-          solution: "Organized the product around the core marketplace roles: producers, suppliers, buyers, and verified transport providers."
-        },
-        {
-          challenge: "Making the platform approachable across different devices and language preferences.",
-          solution: "Focused on responsive layouts and multilingual support for the Ethiopian user base."
-        }
-      ],
-      securityConsiderations: [
-        "Application data and backend access are handled through Supabase services",
-        "Transport providers are presented as verified participants in the marketplace"
-      ],
-      performanceConsiderations: [
-        "Responsive layouts support use across desktop and mobile screens",
-        "The web platform avoids requiring users to install a desktop application to access the marketplace"
-      ],
-      futureImprovements: [
-        "Expand producer, supplier, buyer, and transport-provider participation across more Ethiopian markets",
-        "Improve product discovery and connections between marketplace participants",
-        "Continue refining the experience based on feedback from real farmers, buyers, and suppliers"
-      ],
-      lessonsLearned: [
-        "A useful marketplace must serve the needs of every participant in the supply chain, not only one side of the transaction.",
-        "Building for a diverse local market requires clear interfaces, language accessibility, and attention to mobile use."
-      ],
-      screenshots: [],
-      githubUrl: "",
-      demoUrl: "https://ethiconnect.et",
-      measuredResultsNote: "EthiConnect is focused on building marketplace participation and connections. Verified user, transaction, and revenue metrics are not published."
     }
   },
   {
