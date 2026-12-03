@@ -738,7 +738,7 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     description: "Building production-grade web applications, customized management solutions, and full-stack software for agricultural, pharmaceutical, and financial utility use cases.",
     highlights: [
       "Architected and deployed PharmaCore Ethiopia, bringing strict inventory and batch expiry tracking to pharmacy operations",
-      "Engineered AgriConnect Ethiopia, connecting regional crop producers directly with buyers across the nation with multi-language support",
+      "Founded and built EthiConnect, a digital agricultural marketplace connecting farmers, producers, suppliers, buyers, and verified transport providers",
       "Developed SmartSpend for intuitive personal cash flow monitoring and visual expense analytics",
       "Leverages AI-assisted software development tools to accelerate delivery without compromising architectural rigor"
     ],
