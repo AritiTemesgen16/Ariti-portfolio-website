@@ -328,147 +328,100 @@ export const PROJECTS: Project[] = [
     }
   },
   {
-    id: "agriconnect-ethiopia",
-    slug: "agriconnect-ethiopia",
-    title: "AgriConnect Ethiopia",
-    subtitle: "Direct Farmer-to-Buyer Agricultural Marketplace",
+    id: "ethiconnect",
+    slug: "ethiconnect",
+    title: "EthiConnect",
+    subtitle: "Ethiopia's Agricultural Marketplace",
     category: "AgriTech",
-    summary: "A specialized digital marketplace platform designed to bridge the gap between regional agricultural producers and urban buyers across Ethiopia, facilitating direct crop listings, price discovery, and order management.",
+    summary: "EthiConnect is building a more connected agricultural marketplace in Ethiopia, bringing farmers, producers, suppliers, buyers, and verified transport providers into one digital platform. It helps participants discover available products, connect with potential trading partners, and find transport support for moving agricultural goods.",
     featured: true,
     coverImage: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80",
-    period: "2024 - 2025",
-    role: "Full-Stack Developer",
-    technologies: ["React", "TypeScript", "Node.js", "Express.js", "PostgreSQL", "Tailwind CSS", "REST APIs", "Git"],
+    period: "2025 - Present",
+    role: "Founder & Full-Stack Developer",
+    technologies: ["React", "TypeScript", "Supabase", "Tailwind CSS", "Lovable"],
     caseStudy: {
-      valueProposition: "A bi-directional, tri-lingual agricultural marketplace connecting regional crop farmers directly with commercial urban buyers to eliminate predatory middleman markups.",
-      overview: "AgriConnect Ethiopia empowers local grain, pulse, and produce farmers by connecting them directly with wholesalers, hotel chains, and retail food distributors across Ethiopia. By providing transparent commodity pricing and direct inquiry channels, the system reduces reliance on predatory regional brokers.",
-      problem: "Smallholder farmers in regional Ethiopia face severe market information asymmetry and limited direct selling channels, leading to post-harvest crop spoilage and deflated earnings. Simultaneously, commercial buyers in urban centers struggle with sourcing consistency and price inflation.",
+      valueProposition: "A digital marketplace creating clearer connections between Ethiopia's agricultural producers, buyers, suppliers, and transport providers.",
+      overview: "EthiConnect is an Ethiopian agricultural marketplace designed to make it easier for farmers and producers to reach potential buyers, for buyers to discover available agricultural products, and for suppliers and verified transport providers to participate in the same marketplace. The goal is to help agricultural businesses find one another and create more opportunities for trade.",
+      problem: "Agricultural producers and buyers can struggle to find one another, compare available supply, and coordinate the services needed to move goods. Fragmented connections can make it harder for producers to reach new markets and for buyers to discover reliable sources.",
       targetUsers: [
-        "Regional smallholder farmers and agricultural producer cooperatives",
-        "Urban grain wholesalers and food commodity traders",
-        "Hotel chains, restaurants, and institutional catering purchasers",
-        "Regional agricultural extension workers assisting local communities"
+        "Farmers and agricultural producers looking to reach more potential buyers",
+        "Buyers and businesses searching for available agricultural products",
+        "Suppliers serving agricultural businesses and producers",
+        "Verified transport providers supporting the movement of agricultural goods"
       ],
-      myRole: "Full-Stack Developer — Designed PostgreSQL relational schema, implemented Express API REST services, built responsive tri-lingual React user interfaces, and implemented low-bandwidth mobile optimization.",
-      solution: "Engineered a bi-directional web marketplace featuring tri-lingual support (English, Amharic Ge'ez script, Afaan Oromo Latin script), structured crop classification, region-based search filters, and direct buyer inquiry submission.",
+      myRole: "Founder & Full-Stack Developer — I lead the product direction and build the platform, shaping its user experience, application features, and Supabase-backed data services.",
+      solution: "Built a digital marketplace that brings the key participants in agricultural trade together. EthiConnect gives producers and suppliers a place to present available products, helps buyers discover potential sources, and includes verified transport providers as part of the wider marketplace.",
       coreFeatures: [
-        "Tri-Lingual Localization: Dynamic UI string switching across English, Amharic, and Afaan Oromo",
-        "Regional Produce Indexing: Search produce by crop type (Teff, Coffee, Pulses, Cereals) and Ethiopian administrative region",
-        "Direct Buyer Inquiry Routing: Form submission channeling order inquiries directly to verified farmers",
-        "Farmer Product Manager: Crop listing interface specifying harvest dates, available quantities (quintals/kg), and pricing",
-        "Low-Bandwidth Mobile Layout: Lightweight client bundle engineered specifically for rural 3G network constraints"
+        "Agricultural Marketplace: A shared digital space for farmers, producers, suppliers, and buyers",
+        "Product Discovery: Helps buyers explore agricultural products and connect with potential suppliers",
+        "Producer Connections: Gives farmers and producers another channel to present their available products",
+        "Verified Transport Network: Connects marketplace participants with verified transport providers",
+        "Multilingual Direction: Designed around the needs of users across Ethiopia, with English, Amharic, and Afaan Oromoo language support"
       ],
       technicalArchitecture: [
-        "Relational PostgreSQL Database enforcing foreign key integrity across users, listings, regional territories, and orders",
-        "Node.js & Express.js REST API service with parameterized SQL queries and input sanitization layers",
-        "React Client with lightweight dictionary-based localization system and responsive flexbox containers",
-        "Optimized static asset pipeline delivering sub-second initial content paints over mobile network connections"
+        "React and TypeScript application delivering the marketplace user experience",
+        "Supabase-backed application data and backend services",
+        "Responsive web experience designed for access across desktop and mobile devices",
+        "Product development and deployment workflow managed through Lovable"
       ],
       technologyStack: [
-        { category: "Frontend", items: ["React 18", "TypeScript", "Tailwind CSS", "Custom i18n Engine", "Lucide React"] },
-        { category: "Backend", items: ["Node.js", "Express.js", "TypeScript", "Parameterized SQL"] },
-        { category: "Database & Storage", items: ["PostgreSQL", "pg-node Client", "B-Tree Search Indexes"] },
-        { category: "Tooling & Environment", items: ["Vite", "Git & GitHub", "Postman", "Linux Containers"] }
+        { category: "Frontend", items: ["React", "TypeScript", "Tailwind CSS"] },
+        { category: "Backend & Data", items: ["Supabase"] },
+        { category: "Development Workflow", items: ["Lovable", "Git & GitHub"] }
       ],
       databaseDesign: {
-        overview: "Fully normalized relational database schema in 3rd Normal Form (3NF). Ensures relational consistency between regional administrative divisions, crop categories, farmer profiles, active listings, and buyer inquiries.",
-        primaryEntities: [
-          {
-            name: "regions",
-            description: "Stores administrative region names in all three supported languages.",
-            keyFields: [
-              { name: "id", type: "SERIAL", description: "Primary Key" },
-              { name: "name_en", type: "VARCHAR(100)", description: "English name (e.g., Oromia, Amhara)" },
-              { name: "name_am", type: "VARCHAR(100)", description: "Amharic Ge'ez script name" },
-              { name: "name_om", type: "VARCHAR(100)", description: "Afaan Oromo Latin script name" }
-            ]
-          },
-          {
-            name: "farmers",
-            description: "Stores verified producer details and location associations.",
-            keyFields: [
-              { name: "id", type: "UUID", description: "Unique Farmer Identifier" },
-              { name: "full_name", type: "VARCHAR(150)", description: "Farmer/Cooperative full name" },
-              { name: "phone_number", type: "VARCHAR(20)", description: "Direct mobile phone number" },
-              { name: "region_id", type: "INT", description: "Foreign key referencing regions table" }
-            ]
-          },
-          {
-            name: "crop_listings",
-            description: "Records produce availability offered by farmers.",
-            keyFields: [
-              { name: "id", type: "UUID", description: "Unique Listing Identifier" },
-              { name: "farmer_id", type: "UUID", description: "Foreign key referencing farmers table" },
-              { name: "crop_name", type: "VARCHAR(100)", description: "Crop trade name" },
-              { name: "quantity_kg", type: "DECIMAL(10,2)", description: "Total quantity available in kg" },
-              { name: "price_per_kg_etb", type: "DECIMAL(10,2)", description: "Price per kg in Ethiopian Birr" },
-              { name: "status", type: "VARCHAR(20)", description: "'ACTIVE' | 'SOLD' | 'EXPIRED'" }
-            ]
-          }
-        ],
-        indexingStrategy: "Composite B-Tree index on crop_listings(category_id, region_id, status) and descending index on created_at for fast multi-parameter marketplace searches."
+        overview: "EthiConnect uses Supabase-backed data services to support its marketplace experience. Detailed database schema and internal implementation information are not published in this public case study.",
+        primaryEntities: [],
+        indexingStrategy: "Detailed database indexing and query implementation are intentionally omitted from this public overview."
       },
       importantTechnicalDecisions: [
         {
-          title: "Lightweight Zero-Dependency Localization System",
-          decision: "Built a custom key-abstraction translation system in TypeScript rather than importing heavy external i18n frameworks.",
-          rationale: "Kept initial client bundle size below 120KB gzipped, essential for snappy loading on rural Ethiopian 3G mobile networks."
+          title: "One Marketplace for Multiple Participants",
+          decision: "Designed the product around farmers, producers, suppliers, buyers, and verified transport providers rather than treating each group as a separate service.",
+          rationale: "A shared marketplace experience helps participants discover relevant connections within the agricultural supply chain."
         },
         {
-          title: "Server-Side Parameterized SQL Queries",
-          decision: "Utilized parameterized SQL queries for all produce search filters.",
-          rationale: "Eliminates SQL injection security vectors while allowing PostgreSQL query planner to cache execution plans for multi-filter queries."
+          title: "Accessible Across Devices",
+          decision: "Built a responsive web experience for desktop and mobile use.",
+          rationale: "Agricultural marketplace participants need to access product and supplier information from the devices available to them."
         },
         {
-          title: "Mobile-First Touch Target & Typography Sizing",
-          decision: "Enforced minimum 44px touch targets and explicit Ge'ez script line-height adjustments.",
-          rationale: "Ensures accessible touch navigation for regional farmers operating mobile devices in outdoor field environments."
+          title: "Supabase-Backed Application Data",
+          decision: "Used Supabase as the platform's backend and data service.",
+          rationale: "Keeps application data and backend capabilities connected to the React and TypeScript experience."
         }
       ],
       challenges: [
         {
-          challenge: "Ensuring smooth accessibility for users operating under variable mobile bandwidth and varying device capabilities.",
-          solution: "Implemented aggressive code splitting, responsive media delivery, and server-side filtering to minimize client payload sizes."
+          challenge: "Serving different participant groups with different needs in one marketplace.",
+          solution: "Organized the product around the core marketplace roles: producers, suppliers, buyers, and verified transport providers."
         },
         {
-          challenge: "Supporting tri-lingual navigation without layout brokenness across Amharic (Ge'ez script) and Latin characters.",
-          solution: "Architected a dictionary-based translation system with flexible container CSS line-heights, ensuring layout alignment across all three scripts."
+          challenge: "Making the platform approachable across different devices and language preferences.",
+          solution: "Focused on responsive layouts and multilingual support for the Ethiopian user base."
         }
       ],
       securityConsiderations: [
-        "Parameterized PostgreSQL queries preventing SQL injection across complex multi-filter endpoints",
-        "Phone number format validation and rate limiting on buyer inquiry submissions to prevent spam attacks",
-        "Strict input sanitization handling HTML entities to prevent Cross-Site Scripting (XSS)"
+        "Application data and backend access are handled through Supabase services",
+        "Transport providers are presented as verified participants in the marketplace"
       ],
       performanceConsiderations: [
-        "Sub-15ms SQL database query execution times for multi-filter produce searches",
-        "Initial client bundle size constrained under 120KB gzipped for fast mobile 3G load speeds",
-        "Lazy-loaded image components with placeholder blur skeletons"
+        "Responsive layouts support use across desktop and mobile screens",
+        "The web platform avoids requiring users to install a desktop application to access the marketplace"
       ],
       futureImprovements: [
-        "Telebirr and local mobile money payment gateway integration for direct buyer deposits",
-        "USSD / SMS gateway integration allowing feature phone users to post crop listings via shortcode",
-        "Real-time Ethiopian Commodity Exchange (ECX) market price ticker integration"
+        "Expand producer, supplier, buyer, and transport-provider participation across more Ethiopian markets",
+        "Improve product discovery and connections between marketplace participants",
+        "Continue refining the experience based on feedback from real farmers, buyers, and suppliers"
       ],
       lessonsLearned: [
-        "Localization for Ethiopian languages requires accounting for Ge'ez script font line-heights, not just string translation.",
-        "Building software for regional markets demands prioritizing raw execution speed and low payload sizes above heavy visual decorations."
+        "A useful marketplace must serve the needs of every participant in the supply chain, not only one side of the transaction.",
+        "Building for a diverse local market requires clear interfaces, language accessibility, and attention to mobile use."
       ],
-      screenshots: [
-        {
-          url: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80",
-          caption: "AgriConnect Regional Produce Directory & Filter Panel",
-          type: "dashboard"
-        },
-        {
-          url: "https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&w=1200&q=80",
-          caption: "Farmer Listing Portal & Multi-language Interface Options",
-          type: "feature"
-        }
-      ],
-      githubUrl: "https://github.com/arititemesgen/agriconnect-ethiopia",
-      demoUrl: "https://agriconnect.demo.et",
-      measuredResultsNote: "Platform user count and marketplace transaction volume are currently Not yet measured."
+      screenshots: [],
+      githubUrl: "",
+      demoUrl: "https://ethiconnect.et",
+      measuredResultsNote: "EthiConnect is focused on building marketplace participation and connections. Verified user, transaction, and revenue metrics are not published."
     }
   },
   {
