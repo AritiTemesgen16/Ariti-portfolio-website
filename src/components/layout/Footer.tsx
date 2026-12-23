@@ -26,7 +26,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               </span>
             </div>
             <p className="text-sm text-slate-400 max-w-md leading-relaxed">
-              Software Developer & Full-Stack Engineer based in Ethiopia. Building high-reliability web platforms, customized pharmacy management systems, direct agricultural marketplaces, and financial application architectures.
+              Software Developer & Full-Stack Engineer based in Addis Ababa, Ethiopia. Building dependable web applications, business systems, and EthiConnect, a multilingual marketplace connecting agricultural sellers and buyers.
             </p>
             <div className="flex items-center gap-4 text-xs font-mono-tech text-slate-400 pt-2">
               <span className="flex items-center gap-1">
