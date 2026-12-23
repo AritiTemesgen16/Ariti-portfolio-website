@@ -60,6 +60,7 @@ export interface CaseStudyData {
   screenshots: ScreenshotItem[];
   githubUrl: string;
   demoUrl: string;
+  playStoreUrl?: string;
   measuredResultsNote?: string;
 }
 
