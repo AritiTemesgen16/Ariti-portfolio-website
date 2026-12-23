@@ -188,10 +188,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
               {/* Response Time SLA */}
               <div className="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-xs text-emerald-800 dark:text-emerald-300 space-y-1">
                 <div className="font-bold flex items-center gap-1.5">
-                  <Clock className="w-4 h-4 text-emerald-500" /> Guaranteed Response SLA
+                  <Clock className="w-4 h-4 text-emerald-500" /> Response Commitment
                 </div>
                 <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Messages are reviewed daily. You will receive a personal reply within 24 business hours.
+                  Messages are reviewed regularly. I aim to respond promptly and will follow up with clear next steps.
                 </p>
               </div>
 
