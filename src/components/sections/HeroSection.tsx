@@ -108,8 +108,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
                 <div className="text-xs text-slate-500 dark:text-slate-400 font-medium">Degrees Held</div>
               </div>
               <div>
-                <div className="text-xl sm:text-2xl font-mono-tech font-bold text-slate-900 dark:text-slate-100">100%</div>
-                <div className="text-xs text-slate-500 dark:text-slate-400 font-medium">Authentic Craft</div>
+                <div className="text-xl sm:text-2xl font-mono-tech font-bold text-slate-900 dark:text-slate-100">Live</div>
+                <div className="text-xs text-slate-500 dark:text-slate-400 font-medium">Product Shipped</div>
               </div>
             </div>
 
@@ -172,7 +172,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
                   <span className="flex items-center gap-1 text-slate-300">
                     <Sparkles className="w-3 h-3 text-amber-400" /> Core Engineering Priorities
                   </span>
-                  <span className="text-emerald-400">100% Type-Safe</span>
+                  <span className="text-emerald-400">TypeScript-First</span>
                 </div>
                 <div className="flex flex-wrap gap-1.5">
                   <Badge variant="tech" size="sm">Relational Schemas</Badge>
