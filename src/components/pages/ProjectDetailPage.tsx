@@ -123,6 +123,18 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
               </a>
             )}
 
+            {cs.playStoreUrl && (
+              <a
+                href={cs.playStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono-tech font-semibold bg-emerald-600 text-white hover:bg-emerald-700 transition-colors shadow-xs"
+                title="Download on Google Play"
+              >
+                Google Play
+              </a>
+            )}
+
             {cs.demoUrl && cs.demoUrl !== '' && (
               <a
                 href={cs.demoUrl}
