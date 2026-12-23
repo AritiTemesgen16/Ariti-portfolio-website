@@ -231,7 +231,7 @@ export const PROJECTS: Project[] = [
         {
           title: "Dual Anti-Spam Security Shield",
           decision: "Combined server-side IP rate limiting with an invisible frontend honeypot field.",
-          rationale: "Eliminates 100% of automated spam bots without burdening busy healthcare procurement managers with intrusive CAPTCHA challenges."
+          rationale: "Reduces automated spam without burdening procurement managers with intrusive CAPTCHA challenges."
         }
       ],
       challenges: [
