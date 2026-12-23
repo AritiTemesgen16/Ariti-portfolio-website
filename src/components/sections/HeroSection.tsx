@@ -52,7 +52,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
 
             {/* 4. Professional Summary */}
             <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-              I combine software engineering expertise with formal training in management to design and build practical, production-ready digital solutions. I specialize in full-stack web applications, business management systems, and scalable database architectures, with a focus on reliability, usability, and solving real-world operational challenges.
+              {PROFILE.bio}
             </p>
 
             {/* Location & Languages bar */}
@@ -157,11 +157,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
                 </div>
                 <div className="pl-4">
                   <span className="text-slate-400">systemsBuilt:</span> [
-                  <span className="text-emerald-300">"SmartSpend"</span>, <span className="text-emerald-300">"AgriConnect"</span>, <span className="text-emerald-300">"PharmaCore"</span>
+                  <span className="text-emerald-300">"SmartSpend"</span>, <span className="text-emerald-300">"EthiConnect"</span>, <span className="text-emerald-300">"PharmaCore"</span>
                   ],
                 </div>
                 <div className="pl-4">
-                  <span className="text-slate-400">status:</span> <span className="text-emerald-400">"READY_FOR_COMMISSION"</span>
+                  <span className="text-slate-400">status:</span> <span className="text-emerald-400">"OPEN_TO_OPPORTUNITIES"</span>
                 </div>
                 <div>&#125;;</div>
               </div>
