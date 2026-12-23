@@ -96,6 +96,18 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onOpenCaseStu
                 <Github className="w-4 h-4" />
               </a>
             )}
+            {project.caseStudy?.playStoreUrl && (
+              <a
+                href={project.caseStudy.playStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"
+                aria-label={`Download ${project.title} on Google Play`}
+                title="Google Play"
+              >
+                <span className="text-[10px] font-bold">PLAY</span>
+              </a>
+            )}
             {(project.demoUrl || project.caseStudy?.demoUrl) && (project.demoUrl || project.caseStudy?.demoUrl) !== '' && (
               <a
                 href={project.demoUrl || project.caseStudy?.demoUrl}
