@@ -5,7 +5,7 @@ export const PROFILE = {
   name: "Ariti Temesgen Wayu",
   title: "Software Developer & Full-Stack Engineer",
   academicQualification: "Computer Science & Management Graduate",
-  tagline: "Building scalable, high-performance web applications and digital systems designed for real-world reliability.",
+  tagline: "I build dependable web applications and business systems that turn complex operational needs into clear, usable software.",
   location: "Addis Ababa, Ethiopia",
   profileImage: defaultProfileImg,
   education: {
@@ -23,7 +23,7 @@ export const PROFILE = {
     { name: "Amharic", proficiency: "Native / Bilingual" },
     { name: "Afaan Oromo", proficiency: "Native / Bilingual" }
   ],
-  bio: "I combine software engineering expertise with formal training in management to design and build practical, production-ready digital solutions. I specialize in full-stack web applications, business management systems, and scalable database architectures, with a focus on reliability, usability, and solving real-world operational challenges.",
+  bio: "I am a Software Developer and Full-Stack Engineer with academic backgrounds in Computer Science and Management. I design, build, and improve web applications, business platforms, and data-driven systems from user experience through backend services and database design. As the founder and engineer behind EthiConnect, I have taken a real-world product from concept to a live web platform and Android app. I bring a practical mix of software engineering, product ownership, and business-process understanding, with a focus on maintainable code, secure data handling, responsive interfaces, and clear communication. I am open to full-time engineering opportunities, remote roles, and well-defined freelance projects.",
   availability: "Available for full-time engineering roles, freelance contracts, and software consultations",
   contact: {
     email: "arititemesgen16@gmail.com",
@@ -40,26 +40,26 @@ export const PROJECTS: Project[] = [
     id: "ethiconnect",
     slug: "ethiconnect",
     title: "EthiConnect",
-    subtitle: "Ethiopia's Agricultural Marketplace",
+    subtitle: "A Multilingual Marketplace Connecting Ethiopia's Agricultural Supply Chain",
     category: "AgriTech",
-    summary: "EthiConnect is building a more connected agricultural marketplace in Ethiopia, bringing farmers, producers, suppliers, buyers, and verified transport providers into one digital platform. It helps participants discover available products, connect with potential trading partners, and find transport support for moving agricultural goods.",
+    summary: "Founded and developed by Ariti Temesgen Wayu, EthiConnect is a live digital marketplace built to help farmers, producers, suppliers, buyers, and transport providers connect across Ethiopia. The platform supports product discovery, seller listings, direct inquiries and messaging, multilingual access, and transport connections through a responsive website and Android app.",
     featured: true,
     coverImage: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80",
     period: "2025 - Present",
     role: "Founder & Full-Stack Developer",
     technologies: ["React", "TypeScript", "Supabase", "Tailwind CSS", "Lovable"],
     caseStudy: {
-      valueProposition: "A digital marketplace creating clearer connections between Ethiopia's agricultural producers, buyers, suppliers, and transport providers.",
-      overview: "EthiConnect is an Ethiopian agricultural marketplace designed to make it easier for farmers and producers to reach potential buyers, for buyers to discover available agricultural products, and for suppliers and verified transport providers to participate in the same marketplace. The goal is to help agricultural businesses find one another and create more opportunities for trade.",
-      problem: "Agricultural producers and buyers can struggle to find one another, compare available supply, and coordinate the services needed to move goods. Fragmented connections can make it harder for producers to reach new markets and for buyers to discover reliable sources.",
+      valueProposition: "A live, multilingual digital marketplace designed to make agricultural product discovery and business connections more accessible across Ethiopia.",
+      overview: "EthiConnect is a live Ethiopian marketplace that brings farmers, producers, suppliers, and buyers into one digital environment. Users can publish product listings, discover available products by category and location, and contact one another through inquiries and messaging. The platform is available through a responsive website and an Android application, with English, Amharic, and Afaan Oromoo support. Its purpose is to reduce discovery friction and make direct market connections easier. Buyers and sellers agree on prices, product quality, payment, and delivery directly with one another.",
+      problem: "Farmers, producers, suppliers, and buyers often rely on fragmented networks to discover products and make business connections. Limited visibility across locations and dependence on informal introductions can make it harder for sellers to reach potential customers and for buyers to identify available supply.",
       targetUsers: [
         "Farmers and agricultural producers looking to reach more potential buyers",
         "Buyers and businesses searching for available agricultural products",
         "Suppliers serving agricultural businesses and producers",
         "Verified transport providers supporting the movement of agricultural goods"
       ],
-      myRole: "Founder & Full-Stack Developer — I lead the product direction and build the platform, shaping its user experience, application features, and Supabase-backed data services.",
-      solution: "Built a digital marketplace that brings the key participants in agricultural trade together. EthiConnect gives producers and suppliers a place to present available products, helps buyers discover potential sources, and includes verified transport providers as part of the wider marketplace.",
+      myRole: "Founder & Full-Stack Developer — I lead product direction and hands-on development, translating marketplace requirements into user flows, responsive interfaces, application features, backend integrations, and data services. I also coordinate product refinement and release readiness.",
+      solution: "Developed and launched a multilingual marketplace across web and Android. Sellers can create product listings with photos, details, categories, and locations; buyers can browse by category and area, save listings, and contact sellers through inquiries and messaging. The wider product direction also includes transport connections to support the movement of goods.",
       coreFeatures: [
         "Agricultural Marketplace: A shared digital space for farmers, producers, suppliers, and buyers",
         "Product Discovery: Helps buyers explore agricultural products and connect with potential suppliers",
@@ -130,6 +130,7 @@ export const PROJECTS: Project[] = [
       screenshots: [],
       githubUrl: "",
       demoUrl: "https://ethiconnect.et",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.ethiconnect.app",
       measuredResultsNote: "EthiConnect is focused on building marketplace participation and connections. Verified user, transaction, and revenue metrics are not published."
     }
   },
