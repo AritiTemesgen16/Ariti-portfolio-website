@@ -31,19 +31,19 @@ export const AboutSection: React.FC = () => {
         <SectionHeader
           eyebrow="Developer Profile"
           title="About Ariti Temesgen Wayu"
-          subtitle="Software developer focused on building pragmatic, reliable web software, custom management tools, and database systems."
+          subtitle="Full-stack engineering grounded in practical problem-solving, product ownership, and business-process understanding."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-6 text-slate-700 dark:text-slate-300 text-base leading-relaxed">
             <p className="font-medium text-slate-900 dark:text-slate-100 text-lg">
-              I am a Software Developer holding degrees in both Computer Science and Management, based in Addis Ababa, Ethiopia. I combine software engineering expertise with business and operational insight to build reliable digital solutions that solve real-world operational challenges.
+              I am a Software Developer and Full-Stack Engineer based in Addis Ababa, Ethiopia, with academic backgrounds in Computer Science and Management. I combine hands-on engineering with an understanding of business operations to build software that is useful, dependable, and maintainable.
             </p>
             <p>
-              My engineering approach prioritizes technical correctness, maintainability, and clean user experience over superficial trends. Having designed platforms like <strong className="text-slate-900 dark:text-slate-100">PharmaCore Ethiopia</strong> (pharmacy inventory with batch/expiry tracking) and <strong className="text-slate-900 dark:text-slate-100">AgriConnect Ethiopia</strong> (direct farmer marketplace with tri-lingual support), I understand how to turn complex real-world requirements into resilient software.
+              My work spans product development and business software, including <strong className="text-slate-900 dark:text-slate-100">EthiConnect</strong>, a live multilingual marketplace available on the web and Google Play, and <strong className="text-slate-900 dark:text-slate-100">PharmaCore Ethiopia</strong>, a pharmacy operations system with inventory, batch, and expiry workflows. These projects have strengthened my ability to translate real operational needs into thoughtful user experiences, dependable application logic, and structured data systems.
             </p>
             <p>
-              Whether collaborating on full-time engineering teams or executing freelance client contracts, I bring strong TypeScript, React, Node.js, PostgreSQL, and MongoDB expertise to every project.
+              I work comfortably across the product lifecycle: understanding requirements, shaping technical approaches, implementing frontend and backend features, integrating data services, testing critical workflows, and refining releases. I am interested in full-time, remote, and contract opportunities where I can contribute to a capable engineering team and deliver measurable product value.
             </p>
             <div className="pt-4 space-y-3">
               <h3 className="text-base font-bold text-slate-900 dark:text-slate-100 uppercase font-mono-tech tracking-wider text-xs">Why Work With Me</h3>
