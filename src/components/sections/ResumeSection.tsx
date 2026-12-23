@@ -89,7 +89,7 @@ ${PROFILE.languages.map(l => `• ${l.name}: ${l.proficiency}`).join('\n')}
 VERIFIED ACHIEVEMENTS & HIGHLIGHTS
 ----------------------------------
 • Computer Science & Management Graduate combining software engineering expertise with formal business management training.
-• Architected and deployed 3 full-stack software systems (PharmaCore, AgriConnect Ethiopia, SmartSpend).
+• Designed and developed full-stack applications and business platforms, including PharmaCore Ethiopia, EthiConnect, and SmartSpend.
 • Engineered tri-lingual localization engines supporting Ge'ez (Amharic) and Latin scripts.
 ================================================================
 `;
@@ -400,7 +400,7 @@ VERIFIED ACHIEVEMENTS & HIGHLIGHTS
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0 mt-0.5" />
-                  <span>Engineered and deployed 3 full-stack software applications (PharmaCore, AgriConnect, SmartSpend)</span>
+                  <span>Designed and developed full-stack applications including PharmaCore Ethiopia, EthiConnect, and SmartSpend</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0 mt-0.5" />
